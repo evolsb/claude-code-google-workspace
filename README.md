@@ -184,3 +184,6 @@ Issues and PRs welcome. If you hit a new gotcha, please open an issue — every 
 ## License
 
 MIT
+
+---
+Built by [Chris Sheehan](https://ctsheehan.com).
